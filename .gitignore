@@ -1,0 +1,47 @@
+# ======================
+# Python
+# ======================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pyd
+*.Python
+env/
+venv/
+ENV/
+.venv/
+*.env
+
+# ======================
+# Vagrant / VM
+# ======================
+.vagrant/
+*.box
+
+# ======================
+# OS / Editor files
+# ======================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+.idea/
+*.vscode/
+*.vscodium/
+*.code-workspace
+
+# ======================
+# Logs
+# ======================
+*.log
+*.out
+
+# ======================
+# Temporary / cache
+# ======================
+*.tmp
+*.temp

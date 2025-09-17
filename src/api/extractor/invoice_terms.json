@@ -1,0 +1,245 @@
+{
+    "invoice_number": [
+        "Invoice Number",
+        "Invoice No.",
+        "Facture N°",
+        "Numéro de facture",
+        "Invoice #",
+        "Facture numéro",
+        "Ref. Facture",
+        "Numéro",
+        "Facture n°"
+    ],
+    "date": [
+        "Invoice Date",
+        "Date of Invoice",
+        "Issue Date",
+        "Date",
+        "Date d’émission",
+        "Date de facture",
+        "Date facturation"
+    ],
+    "due_date": [
+        "Due Date",
+        "Payment Due",
+        "Date Due",
+        "Payment Deadline",
+        "Date d’échéance",
+        "Date limite de paiement",
+        "Échéance"
+    ],
+    "vendor": [
+        "Vendor",
+        "Supplier",
+        "Seller",
+        "Fournisseur",
+        "Entreprise",
+        "Prestataire"
+    ],
+    "customer": [
+        "Customer",
+        "Client",
+        "Acheteur",
+        "Destinataire"
+    ],
+    "billing_address": [
+        "Billing Address",
+        "Adresse de facturation",
+        "Adresse client",
+        "Adresse du client"
+    ],
+    "shipping_address": [
+        "Shipping Address",
+        "Adresse de livraison",
+        "Adresse expédition"
+    ],
+    "company_registration": [
+        "Company Reg No.",
+        "Business Registration Number",
+        "SIRET",
+        "Numéro SIREN",
+        "Numéro d'immatriculation"
+    ],
+    "vat_number": [
+        "VAT Number",
+        "Numéro de TVA",
+        "TVA intracommunautaire"
+    ],
+    "purchase_order": [
+        "PO Number",
+        "Purchase Order #",
+        "Numéro de commande",
+        "Bon de commande"
+    ],
+    "description": [
+        "Description",
+        "Item Description",
+        "Détail",
+        "Désignation",
+        "Libellé"
+    ],
+    "quantity": [
+        "Quantity",
+        "Qty",
+        "Quantité"
+    ],
+    "unit_price": [
+        "Unit Price",
+        "Price",
+        "Prix unitaire"
+    ],
+    "line_total": [
+        "Line Total",
+        "Total ligne",
+        "Montant ligne"
+    ],
+    "subtotal": [
+        "Subtotal",
+        "Total before tax",
+        "Montant hors taxes (HT)",
+        "Sous‑total",
+        "Total HT"
+    ],
+    "tax": [
+        "Tax",
+        "VAT",
+        "Sales Tax",
+        "TVA",
+        "Impôt",
+        "Taxes"
+    ],
+    "tax_rate": [
+        "Tax Rate",
+        "VAT Rate",
+        "Taux de TVA",
+        "Taux de taxe"
+    ],
+    "tax_amount": [
+        "Tax Amount",
+        "Montant TVA",
+        "Montant taxe"
+    ],
+    "discount": [
+        "Discount",
+        "Remise",
+        "Reduction",
+        "Rabais"
+    ],
+    "total": [
+        "Total",
+        "Grand Total",
+        "Total Amount",
+        "Montant total",
+        "Total TTC",
+        "Total à payer",
+        "Somme due"
+    ],
+    "payment_terms": [
+        "Payment Terms",
+        "Terms",
+        "Conditions de paiement",
+        "Modalités de paiement"
+    ],
+    "bank_details": [
+        "Bank Account Details",
+        "IBAN",
+        "SWIFT/BIC",
+        "Coordonnées bancaires",
+        "Détails bancaires"
+    ],
+    "currency": [
+        "Currency",
+        "Devise",
+        "€",
+        "USD",
+        "EUR",
+        "£"
+    ],
+    "email": [
+        "Email",
+        "E‑mail",
+        "Courriel"
+    ],
+    "phone": [
+        "Phone",
+        "Telephone",
+        "Téléphone",
+        "Tel."
+    ],
+    "address": [
+        "Address",
+        "Adresse"
+    ],
+    "city": [
+        "City",
+        "Ville"
+    ],
+    "postal_code": [
+        "Postal Code",
+        "Zip Code",
+        "Code Postal"
+    ],
+    "country": [
+        "Country",
+        "Pays"
+    ],
+    "reference": [
+        "Reference",
+        "Référence",
+        "Ref."
+    ],
+    "credit_note": [
+        "Credit Note",
+        "Note de crédit"
+    ],
+    "pro_forma": [
+        "Pro Forma Invoice",
+        "Facture Proforma",
+        "Facture préétablie"
+    ],
+    "invoice_type": [
+        "Invoice Type",
+        "Type de facture"
+    ],
+    "shipping_cost": [
+        "Shipping",
+        "Shipping Cost",
+        "Frais de livraison",
+        "Transport"
+    ],
+    "amount_paid": [
+        "Amount Paid",
+        "Montant payé"
+    ],
+    "balance_due": [
+        "Balance Due",
+        "Solde dû",
+        "Reste à payer"
+    ],
+    "payment_date": [
+        "Payment Date",
+        "Date de paiement"
+    ],
+    "late_fee": [
+        "Late Fee",
+        "Frais de retard"
+    ],
+    "terms": [
+        "Terms",
+        "Terms & Conditions",
+        "Conditions générales",
+        "Conditions générales de vente"
+    ],
+    "seller_contact": [
+        "Seller Contact",
+        "Contact du fournisseur"
+    ],
+    "buyer_contact": [
+        "Buyer Contact",
+        "Contact client"
+    ],
+    "logo": [
+        "Logo",
+        "Logo de l'entreprise"
+    ]
+}
